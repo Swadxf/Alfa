@@ -1,0 +1,8 @@
+pandas==2.3.3
+numpy==2.4.0
+scikit-learn==1.8.0
+catboost==1.2.10
+tqdm==4.67.3
+threadpoolctl==3.6.0
+joblib==1.5.3
+
